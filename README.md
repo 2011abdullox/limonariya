@@ -28,29 +28,24 @@ npm run build
 
 ---
 
-## 2. Aloqa ma'lumotlarini o'zgartirish
+## 2. Telefon va ijtimoiy tarmoq ma'lumotlarini o'zgartirish
 
-Barcha telefon raqami, Telegram, Instagram, manzil va xarita havolasi bitta faylda joylashgan:
+Telefon raqamlari, Telegram va Instagram ma'lumotlari bitta faylda joylashgan:
 `src/data/contact.json`
 
 ```json
 {
-  "phones": ["+998901234567", "+998907654321"],
-  "phonesDisplay": ["+998 90 123 45 67", "+998 90 765 43 21"],
+  "phones": ["+998777929191", "+998946300080"],
+  "phonesDisplay": ["+998 77 792 91 91", "+998 94 630 00 80"],
   "telegram": "limonaria_restaurant",
   "telegramUrl": "https://t.me/limonaria_restaurant",
-  "instagram": ["limonaria_uz"],
-  "address": "Toshkent shahri, Limonaria Restaurant",
-  "mapLink": "https://maps.google.com/?q=Toshkent+Limonaria+Restaurant",
-  "mapEmbedUrl": "",
-  "workingHours": "10:00 - 23:00"
+  "instagram": ["limonaria_uz"]
 }
 ```
 
 - `phones` va `phonesDisplay`: `tel:` havolasi va ekranda ko'rinadigan telefon raqamlari ro'yxati.
 - `telegram` va `telegramUrl`: `@` belgisiz Telegram username va to'liq Telegram havolasi.
-- `mapLink`: `"Xaritada ochish"` tugmasi uchun Google Maps / Yandex Maps havolasi.
-- `mapEmbedUrl`: Google Maps'dan olingan `embed` havolasi. Agar bo'sh (`""`) qoldirilsa, xarita iframe'i yashiriladi va faqat `"Xaritada ochish"` tugmasi ko'rsatiladi.
+- `instagram`: Instagram sahifasi username'i (`@` belgisiz).
 
 ---
 

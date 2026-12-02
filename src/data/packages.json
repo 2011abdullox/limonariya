@@ -1,0 +1,165 @@
+{
+  "tiers": [108, 156, 204, 252, 300],
+  "packages": [
+    {
+      "id": "oddiy",
+      "name": "Oddiy menyu",
+      "priceType": "perPerson",
+      "prices": {
+        "108": 140000,
+        "156": 125000,
+        "204": 110000,
+        "252": 100000,
+        "300": 90000
+      },
+      "items": [
+        "Birinchi ovqat",
+        "Ikkinchi ovqat",
+        "Salatlar 3 xil",
+        "Somsa",
+        "Limon",
+        "Suzma",
+        "Bodom funduk shokolad",
+        "Patir non",
+        "Xizmat ko'rsatish",
+        "Choy: qora, ko'k, limon choy"
+      ],
+      "extras": [
+        "Bonuslar",
+        "Svetomuzika",
+        "Apparat kalonka usilitel",
+        "Monitor",
+        "Kelin kuyov va sanatkor stoli"
+      ]
+    },
+    {
+      "id": "vip",
+      "name": "Vip menyu",
+      "priceType": "perPerson",
+      "prices": {
+        "108": 210000,
+        "156": 185000,
+        "204": 170000,
+        "252": 165000,
+        "300": 160000
+      },
+      "items": [
+        "Birinchi ovqat",
+        "Ikkinchi ovqat",
+        "Salatlar 3 xil",
+        "Somsa",
+        "Myasnoy assorti",
+        "Sir assorti",
+        "Svejiy assorti marinovka",
+        "KFS",
+        "Mevalar assorti",
+        "Shirinliklar",
+        "Labniy jem",
+        "Mavsumiy meva, smetka",
+        "Napitka vin",
+        "Mohito",
+        "Limon miyatali",
+        "Bodom funduk shokolad vin",
+        "Patir non",
+        "Choy: ko'k, qora, limon"
+      ],
+      "extras": [
+        "Svetomuzika",
+        "Monitor",
+        "Usilitel kalonka",
+        "Ofarmleniya va zal",
+        "Kelin kuyov stoli",
+        "Sanatkorlar stoli"
+      ]
+    },
+    {
+      "id": "vip-paket",
+      "name": "Vip menyu (to'liq paket)",
+      "priceType": "total",
+      "prices": {
+        "108": 38000000,
+        "156": 44000000,
+        "204": 53000000,
+        "252": 58000000,
+        "300": 65000000
+      },
+      "items": [
+        "Birinchi ovqat",
+        "Ikkinchi ovqat",
+        "Salatlar 3 xil",
+        "Somsa",
+        "Myasnoy assorti",
+        "Sir assorti",
+        "Svejiy assorti marinovka",
+        "KFS",
+        "Mevalar assorti",
+        "Shirinliklar",
+        "Labniy jem",
+        "Mavsumiy meva, smetka",
+        "Napitka vin",
+        "Limon miyatali",
+        "Bodom funduk shokolad vin",
+        "Patir non",
+        "Choy: ko'k, qora, limon"
+      ],
+      "extras": [
+        "Abslyuga (xizmat)",
+        "Svetomuzika",
+        "Monitor",
+        "Usilitel kalonka",
+        "Ofarmleniya va zal",
+        "Kelin kuyov stoli",
+        "Sanatkorlar stoli",
+        "Sanatkorlar",
+        "2 ta video, 2 ta foto, 1 ta albom",
+        "Karnay surnay",
+        "Kuyov uyini bezatish",
+        "Avto kortej: 222 Mers, 2 ta Vito",
+        "Avtobus",
+        "Foto studiya",
+        "Taklifnomalar",
+        "Kelinga va onalarga gul",
+        "Raqqosalar"
+      ]
+    },
+    {
+      "id": "osh-vip",
+      "name": "Osh Vip menyu",
+      "priceType": "total",
+      "prices": {
+        "108": 17000000,
+        "156": 22000000,
+        "204": 27000000,
+        "252": 30000000,
+        "300": 34000000
+      },
+      "items": [
+        "Chuchvara",
+        "Pishiriq tarteletka",
+        "Non patir",
+        "Uzum yoki mavsumiy meva",
+        "Bodring pomidor",
+        "Qovun tarvuz mavsumiy meva",
+        "Qo'qon holvasi",
+        "Chola fanta",
+        "Quruq choylar 0.5",
+        "Vlajniy salfetka",
+        "Bodom funduk shokolad",
+        "Novvot kand",
+        "Mag'iz 2 xil",
+        "Barge",
+        "Suv (gazsiz, gaz)",
+        "To'y oshi (qazisi ichida)"
+      ],
+      "extras": [
+        "Video kamera 1 ta",
+        "O'rtakash 1 ta",
+        "Sahna monitor (2 ta)",
+        "Apparat kalonka",
+        "Domlaga mikrofon",
+        "Musiqa qo'yish xizmati",
+        "Xizmat ko'rsatish"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "zal-taqdimoti",
+    "title": "Limonaria zali bo'ylab video sayohat (namuna)",
+    "type": "mp4",
+    "src": "/videos/zal-taqdimoti.mp4",
+    "poster": "/images/services/sanatkorlar.jpg"
+  },
+  {
+    "id": "vip-dasturxon",
+    "title": "VIP to'y dasturxoni va bezaklar (namuna)",
+    "type": "mp4",
+    "src": "/videos/vip-dasturxon.mp4",
+    "poster": "/images/services/kuyov-uyi-bezagi.jpg"
+  },
+  {
+    "id": "toy-tantanasi",
+    "title": "Limonaria Restaurant — tantanali oqshom (YouTube namuna)",
+    "type": "youtube",
+    "src": "https://www.youtube.com/watch?v=PLACEHOLDER_VIDEO_ID",
+    "poster": "/images/services/raqqosalar.jpg"
+  }
+]

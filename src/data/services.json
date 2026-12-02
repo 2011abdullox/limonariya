@@ -1,0 +1,10 @@
+[
+  { "id": "avtobus", "title": "Avtobus xizmati", "image": "/images/services/avtobus.jpg" },
+  { "id": "mers", "title": "Mers 222", "image": "/images/services/mers-222.jpg" },
+  { "id": "vito", "title": "2 ta Vito", "image": "/images/services/vito.jpg" },
+  { "id": "bezak", "title": "Afarmleniya kuyov uyi", "image": "/images/services/kuyov-uyi-bezagi.jpg" },
+  { "id": "karnay", "title": "Karnay surnay", "image": "/images/services/karnay-surnay.jpg" },
+  { "id": "foto", "title": "Video foto albom", "image": "/images/services/video-foto-albom.jpg" },
+  { "id": "sanatkor", "title": "Sanatkorlar + boshlovchi", "image": "/images/services/sanatkorlar.jpg" },
+  { "id": "raqqosa", "title": "Raqqosalar", "image": "/images/services/raqqosalar.jpg" }
+]
